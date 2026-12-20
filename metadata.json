@@ -1,0 +1,6 @@
+{
+  "name": "Mindfold",
+  "description": "A focused daily brain-training game suite for spatial memory, attention, mental math, pattern logic, and working memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
